@@ -1,1 +1,7 @@
-Blank
+Systems Analyst/Coordinator 
+
+This role entails carrying out tactical data analysis on the system in question, this analysis will allow them to carry out a subset of tasks relating to the system's development. They will conduct these tasks in a logical order beginning with designing the system, this involves the appearance of the system - how it appears on the page and operates on the front/user end. 
+
+They will then model the system, having it appear as a smoke and mirrors prototype on the front end so it gives an impression of how the system will look and operate. They will then pass these along with any issues to the developers, as the developers create the system and generate all the necessary files the System Coordinator must ensure the files and data are kept in an orderly fashion on Github. Any and all documentation such as any requirements or designs must be filed correctly, diagrams such as Use Case, Sequence, ERD and test plans will all need to be kept together but separate from the system code.
+
+The developers will require these diagrams so that they can construct the system, if they are blended in with code within the repository it will be problematic as there are likely to be a lot of files stored in it. The code written by the developers will need to be viewed by the Systems Analyst/coordinator to see if it can be understood and they will be responsible for linking the development and plan.  
