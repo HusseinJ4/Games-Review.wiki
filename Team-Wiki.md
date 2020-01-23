@@ -4,7 +4,7 @@ Welcome to the Games-Review wiki! - Building a games review website, built using
 
 
 User requirements
-
+To allow other user to add another review to a game 
 
 
 
