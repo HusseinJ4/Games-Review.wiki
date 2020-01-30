@@ -3,8 +3,10 @@ Welcome to the Games-Review wiki! - Building a games review website, built using
 
 
 
-User requirements
-The users will need the ability to add reviews to a game, also they will need the option to add description as well. Each game will need to have its own individual page for its review and description. Additional pages are required for developers of the game and every game they have made will link into the individual game pages. The users will need the ability 
+User requirements -
+The users will need the ability to add reviews to a game, also they will need the option to add description as well. Each game will need to have its own individual page for its review and description. Additional pages are required for developers of the game and every game they have made will link into the individual game pages. The users will need the ability to reply on what other users comments have written and also delete their own comments, if user wants to block another user i will need to implement that feature, if the user has written an unnecessary comment then they will need to be blocked.
+
+Other users can tag their game genre 
 
 
 
