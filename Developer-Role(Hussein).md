@@ -1,4 +1,6 @@
 My name is Hussein and my role within the team is user requirements, so I have to find out and list all the user's requirements to start the project; which is very important task because without user requirements we can't create the website according to the clients needs. I will need to make sure that the developer will have its own page and all the games the made will be linked that page.
 
-I have made a use case diagram which shows how the user and client interacting with the system. The interaction the user can make are view games details and the game list. They will also have the ability to login and register, view the developers and add the comment about the developers.
+I have made a use case diagram which shows how the user and client interacting with the system. The interaction the user can make are view games details and the game list and if they want to add a review they can. if they want to watch a trailer of the game they can if the select a game from the view games details.  They will also have the ability to login and register, view the developers and add the comment about the developers, they also have the option to reply to other users comments. 
+
+The interactions the client can only do are Add a game or remove a game. They can make changes to the game by updating it as well as viewing all the users. If as user needs to be blocked they the client has the option to block the user. 
  
