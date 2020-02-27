@@ -2,4 +2,4 @@ My role within the team is user requirements and Developer, so I have to find ou
 
 When we collected all the user requirement then create the usecase diagram and ERD diagram; we can start building up our pages for individual requirement.
 
-I have created use case descriptions for all the use case and test plan log to do the testing in the future; so far I created test type, test data and expected result. We can add the actual result when we completed our project.  
+Tarun created the ERD diagram and Class diagram and Hussein created the use case diagram and event table.I have created use case descriptions for all the use cases. within the use case descriptions, I explained what happens if the user or client click some action and how system response back to them. I have also created the test plan log to do the testing in the future; so far I created test type, test data and expected result. We can add the actual result when we completed our project.  
